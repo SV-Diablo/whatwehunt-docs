@@ -1,0 +1,70 @@
+name: Bug report
+description: Something in What We Hunt doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report it. Please check the open issues first: it may already be there.
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: What We Hunt version
+      description: Shown in the mod list, or in the jar name.
+      placeholder: "2.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: neoforge_version
+    attributes:
+      label: NeoForge version
+      placeholder: "21.1.220"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: side
+    attributes:
+      label: Where does it happen?
+      options:
+        - Single player
+        - Multiplayer (on a server)
+        - Both
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The steps, one per line. If it only happens with another mod installed, say which.
+      placeholder: |
+        1. Place a cage trap
+        2. Lure a wolf into it
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods and shaders
+      description: Your mod list, or the modpack and its version. Mention shaders or resource packs too.
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: |
+        Upload `logs/latest.log` (and `crash-reports/...` if the game crashed) to https://mclo.gs and paste the link here.
+      placeholder: https://mclo.gs/...
